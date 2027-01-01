@@ -99,8 +99,11 @@ h3 { font-size: 1.15rem; margin: 0 0 10px; }
   .app-card { flex-direction: column; }
   .app-card .shot { flex-basis: auto; width: 180px; }
 }
+/* For apps that are used sideways: the screenshot above the text */
+.app-card-wide { flex-direction: column; }
+.app-card-wide .shot { flex: 0 0 auto; width: 100%; }
 
-/* Plain phone screenshots (1080 × 2105, no frame) */
+/* Plain phone screenshots (no frame) */
 .shot-img {
   width: 100%; height: auto;
   border-radius: 18px; background: var(--card);
@@ -117,6 +120,7 @@ h3 { font-size: 1.15rem; margin: 0 0 10px; }
   gap: 20px; overflow-x: auto; padding: 4px 4px 20px;
   scroll-snap-type: x mandatory;
 }
+.gallery-wide { grid-auto-columns: min(560px, 84vw); }
 .gallery figure { margin: 0; scroll-snap-align: start; }
 .gallery figcaption { margin-top: 12px; }
 .gallery figcaption strong { display: block; font-size: 1rem; line-height: 1.3; }
